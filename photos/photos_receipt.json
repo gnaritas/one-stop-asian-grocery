@@ -1,38 +1,41 @@
 {
- "slug": "one-stop-asian-grocery",
- "biz": "One Stop Asian Grocery",
- "detail_name": "ONE STOP ASIAN GROCERY LLC",
- "matched_name": "ONE STOP ASIAN GROCERY LLC",
- "matched_addr": "4271 Portage St NW, North Canton, OH 44720",
- "fid": "0x8836d34b636d7db1:0x1594467e145e0459",
- "source": "google-maps-listing",
- "harvested": "2026-12-05T04:43:20-0800",
- "count": 3,
- "photos": [
-  {
-   "file": "photo-1.jpg",
-   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcL5jeXUoIizWwp_VAXncVX-Giv0QQ0hOG4IkKMdtYjg8zsiZdpGE4x6Fgf_GgZ4ymdyK23TR5bzAQ56FioiTi0ZZlPr_TSuxXBTIdsS6pD6Cw-k4nWj14BsLJpAIr-lUH2CoK20Xp4CVFL=w900-h675-p-k-no",
-   "bytes": 132217,
-   "w": 900,
-   "h": 675,
-   "sha256": "fb526e88dfed330a"
-  },
-  {
-   "file": "photo-2.jpg",
-   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOrggE6LYXjvSgYGf-fBUtx_GEBMRY_HezUIMXnyh7ny6tlGCQZXaauVZSCCQz4RmR3adCZbcledh1FxG6ffYFBBIFraZl-1jyXmeS3Lig7p5P9DTUAXRa4_Ul1X1fn7fRfiP4WxD-AOI=w900-h675-p-k-no",
-   "bytes": 65731,
-   "w": 900,
-   "h": 675,
-   "sha256": "bc1357dbd4a4af63"
-  },
-  {
-   "file": "photo-3.jpg",
-   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6nEXJU6FXhvL-D5TladtyV1kUx4ZHyKa5dAuA2qzretWhR7fzq7qQ3EJT2nMUo8E01_oXwzsGdyZIcVmqDIiTBSohskPC5R2MojrIGaL5bdQlmlCQai_pbny25O71slYEZJfoyLf36nNg=w900-h675-p-k-no",
-   "bytes": 130272,
-   "w": 900,
-   "h": 675,
-   "sha256": "ee5a5362183611e7"
-  }
- ],
- "photos_available_on_listing": 3
+  "slug": "one-stop-asian-grocery",
+  "biz": "One Stop Asian Grocery",
+  "detail_name": "ONE STOP ASIAN GROCERY LLC",
+  "matched_name": "ONE STOP ASIAN GROCERY LLC",
+  "matched_addr": "4271 Portage St NW, North Canton, OH 44720",
+  "fid": "0x8836d34b636d7db1:0x1594467e145e0459",
+  "source": "google-maps-listing",
+  "harvested": "2026-12-05T04:43:20-0800",
+  "count": 3,
+  "photos": [
+    {
+      "file": "photo-1.jpg",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcL5jeXUoIizWwp_VAXncVX-Giv0QQ0hOG4IkKMdtYjg8zsiZdpGE4x6Fgf_GgZ4ymdyK23TR5bzAQ56FioiTi0ZZlPr_TSuxXBTIdsS6pD6Cw-k4nWj14BsLJpAIr-lUH2CoK20Xp4CVFL=w900-h675-p-k-no",
+      "bytes": 132217,
+      "w": 900,
+      "h": 675,
+      "sha256": "fb526e88dfed330a",
+      "alt": "One Stop Asian Grocery storefront at 4271 Portage St NW with grand-opening banner and neon OPEN sign"
+    },
+    {
+      "file": "photo-2.jpg",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOrggE6LYXjvSgYGf-fBUtx_GEBMRY_HezUIMXnyh7ny6tlGCQZXaauVZSCCQz4RmR3adCZbcledh1FxG6ffYFBBIFraZl-1jyXmeS3Lig7p5P9DTUAXRa4_Ul1X1fn7fRfiP4WxD-AOI=w900-h675-p-k-no",
+      "bytes": 65731,
+      "w": 900,
+      "h": 675,
+      "sha256": "bc1357dbd4a4af63",
+      "alt": "Portage Square plaza pylon sign at 4271 Portage St NW showing tenant directories"
+    },
+    {
+      "file": "photo-3.jpg",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6nEXJU6FXhvL-D5TladtyV1kUx4ZHyKa5dAuA2qzretWhR7fzq7qQ3EJT2nMUo8E01_oXwzsGdyZIcVmqDIiTBSohskPC5R2MojrIGaL5bdQlmlCQai_pbny25O71slYEZJfoyLf36nNg=w900-h675-p-k-no",
+      "bytes": 130272,
+      "w": 900,
+      "h": 675,
+      "sha256": "ee5a5362183611e7",
+      "alt": "Portage Square plaza pylon and shopping center at 4271 Portage St NW, North Canton"
+    }
+  ],
+  "photos_available_on_listing": 3
 }
