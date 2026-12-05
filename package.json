@@ -1,0 +1,12 @@
+{
+  "name": "one-stop-asian-grocery",
+  "version": "1.0.0",
+  "description": "One Stop Asian Grocery demo site — template v2",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

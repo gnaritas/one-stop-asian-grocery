@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://one-stop-asian-grocery-demo.up.railway.app/sitemap.xml
