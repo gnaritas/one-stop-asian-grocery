@@ -68,7 +68,7 @@ p.nowtel a{color:var(--ink2);text-decoration:none;border-bottom:2px solid var(--
 aside.nowcard address{color:var(--ink2);font-size:.98rem;line-height:1.5}
 
 /* shelf strip under hero */
-section.shelfstrip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--jade);color:#eef3ea;margin-top:1.4rem}
+.shelfstrip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--jade);color:#eef3ea;margin-top:1.4rem} /* element-agnostic: index.html ships a DIV; the old section.shelfstrip selector left the band unpainted on cream — vision-flagged 12-05 */
 .shelfstrip{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 2.2rem;margin:1.4rem 0 0;padding:1rem 1.1rem}
 p.shelf{margin:0;font-size:.88rem;letter-spacing:.06em;color:#d9e6dd;text-align:center}
 p.shelf b{color:#ffdb70;font-weight:700} /* hi-turmeric on jade band — 4.7:1 (gold #cf9d3f was 2.57:1, vision-flagged 12-05) */
